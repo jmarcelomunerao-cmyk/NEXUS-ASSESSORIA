@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NEXUS ASSESSORIA · Parceira AG — Soluções em Antecipação e Crédito</title>
+  <meta name="description" content="NEXUS ASSESSORIA em parceria com AG: antecipação de recebíveis e crédito empresarial para indústrias, comércios e prestadores de serviço." />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased leading-normal">
+  <header class="bg-white shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-green-600 to-green-400 flex items-center justify-center text-white font-bold">NX</div>
+        <div>
+          <h1 class="text-lg font-semibold">NEXUS ASSESSORIA</h1>
+          <p class="text-sm text-gray-500">Parceira Oficial AG · Soluções em Capital e Crédito</p>
+        </div>
+      </div>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="#como-funciona" class="text-sm hover:underline">Como funciona</a>
+        <a href="#solucoes" class="text-sm hover:underline">Soluções</a>
+        <a href="#contato" class="text-sm hover:underline">Contato</a>
+        <a href="#form-indicacao" class="bg-green-600 text-white px-4 py-2 rounded-lg text-sm shadow">Solicitar Análise</a>
+      </div>
+      <button id="menuBtn" class="md:hidden text-gray-600">☰</button>
+    </div>
+  </header>
+
+  <section class="bg-gradient-to-r from-white to-gray-50">
+    <div class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-extrabold leading-tight">Recupere o caixa da sua empresa em dias — com soluções reais e consultoria estratégica.</h2>
+        <p class="mt-4 text-gray-600">A NEXUS ASSESSORIA, em parceria com a AG, oferece linhas de antecipação de recebíveis e crédito empresarial para indústrias, comércios e prestadores de serviço — com análise ágil, taxas competitivas e acompanhamento consultivo.</p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#form-indicacao" class="bg-green-600 text-white px-5 py-3 rounded-lg shadow font-medium">Solicitar análise gratuita</a>
+          <a href="#solucoes" class="px-5 py-3 rounded-lg border border-gray-200 text-sm">Conheça as soluções</a>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow-lg">
+        <h3 class="text-lg font-semibold">Peça agora uma análise gratuita</h3>
+        <p class="text-sm text-gray-500 mt-1">Preencha apenas os dados essenciais. Um consultor da NEXUS ASSESSORIA entrará em contato via WhatsApp.</p>
+        <form id="leadForm" class="mt-4 space-y-3" onsubmit="handleSubmit(event)">
+          <div>
+            <label class="text-sm">Nome da empresa</label>
+            <input name="company" required class="w-full mt-1 px-3 py-2 border rounded-lg" placeholder="Ex: Indústria Alfa Ltda" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="text-sm">Nome do contato</label>
+              <input name="contact" required class="w-full mt-1 px-3 py-2 border rounded-lg" placeholder="Ex: João Silva" />
+            </div>
+            <div>
+              <label class="text-sm">Cargo</label>
+              <input name="role" class="w-full mt-1 px-3 py-2 border rounded-lg" placeholder="Ex: Diretor Financeiro" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="text-sm">Telefone / WhatsApp</label>
+              <input name="phone" required class="w-full mt-1 px-3 py-2 border rounded-lg" placeholder="(31) 9 9692-8531" />
+            </div>
+            <div>
+              <label class="text-sm">E‑mail</label>
+              <input name="email" type="email" required class="w-full mt-1 px-3 py-2 border rounded-lg" placeholder="contato@empresa.com.br" />
+            </div>
+          </div>
+          <div>
+            <label class="text-sm">Qual solução procura?</label>
+            <select name="solution" class="w-full mt-1 px-3 py-2 border rounded-lg">
+              <option>Antecipação de recebíveis</option>
+              <option>Crédito para investimento</option>
+              <option>Capital de giro</option>
+              <option>Consultoria financeira</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-sm">Observações (opcional)</label>
+            <textarea name="notes" class="w-full mt-1 px-3 py-2 border rounded-lg" rows="3" placeholder="Valor aproximado a antecipar / vencimentos / clientes"></textarea>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <button type="submit" class="bg-green-600 text-white px-5 py-2 rounded-lg font-medium">Enviar solicitação</button>
+            <div class="text-xs text-gray-500">Protegemos suas informações.</div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contato" class="mt-10 bg-white border-t">
+    <div class="max-w-6xl mx-auto px-6 py-10 grid md:grid-cols-3 gap-6">
+      <div>
+        <h4 class="font-semibold">NEXUS ASSESSORIA</h4>
+        <p class="text-sm text-gray-600 mt-2">Parceira Oficial AG · Soluções em antecipação de recebíveis e crédito empresarial.</p>
+        <p class="text-sm mt-4">📞 (31) 9 9692‑8531<br>✉️ contato@nexusassessoria.com.br</p>
+      </div>
+      <div>
+        <h4 class="font-semibold">Endereço</h4>
+        <p class="text-sm text-gray-600 mt-2">Belo Horizonte, MG — Atendemos todo o Brasil</p>
+      </div>
+      <div>
+        <h4 class="font-semibold">Parceira</h4>
+        <p class="text-sm text-gray-600 mt-2">AG • Aantecipa — Plataforma de antecipação</p>
+        <a href="https://antecipacao.agantecipa.com.br/indicacao-parceiro-partners" class="text-sm hover:underline">Saiba mais</a>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-6 py-6 text-center text-xs text-gray-500">© NEXUS ASSESSORIA — Todos os direitos reservados</div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/5531996928531" target="_blank" class="fixed bottom-6 right-6 bg-green-600 w-16 h-16 rounded-full flex items-center justify-center text-white text-2xl shadow-lg hover:bg-green-700 transition-colors">📱</a>
+
+  <script>
+    async function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      btn.textContent = 'Enviando...';
+
+      const data = Object.fromEntries(new FormData(form));
+      const whatsappNumber = '5531996928531'; // Número da NEXUS ASSESSORIA
+      const message = encodeURIComponent(`Nova solicitação recebida via site NEXUS ASSESSORIA:\n\nEmpresa: ${data.company}\nContato: ${data.contact}\nCargo: ${data.role}\nTelefone: ${data.phone}\nEmail: ${data.email}\nSolução: ${data.solution}\nObservações: ${data.notes}`);
+
+      // Envio direto para WhatsApp
+      window.open(`https://wa.me/${whatsappNumber}?text=${message}`, '_blank');
+
+      alert('Solicitação enviada com sucesso! Você será redirecionado para o WhatsApp da NEXUS ASSESSORIA.');
+      form.reset();
+      btn.disabled = false;
+      btn.textContent = 'Enviar solicitação';
+    }
+
+    document.getElementById('menuBtn').addEventListener('click', ()=>{
+      const nav = document.querySelector('header div > div:nth-child(3)');
+      nav.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
